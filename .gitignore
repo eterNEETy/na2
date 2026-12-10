@@ -1,0 +1,8 @@
+.*/
+!.gitignore
+!.gitmodules
+*.code-workspace
+.venv/
+__pycache__/
+*.pyc
+.env
