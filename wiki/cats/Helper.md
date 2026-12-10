@@ -11,7 +11,7 @@
 
 ## Memento
 
-<img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/mementos/Cat_Pin.png" alt="Cat Pin" height="60">
+<img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/mementos/Cat_Pin.png" alt="Cat Pin" width="65">
 
 **Cat Pin** (ねこのてバッジ)
 

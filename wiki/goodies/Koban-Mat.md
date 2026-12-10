@@ -17,17 +17,17 @@ A higher weight means the cat is more likely to pick this goodie.
 
 |  | Cat | Weight |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Lexy.png" alt="Lexy" height="30"> | [Lexy](Lexy) | 100 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Chip.png" alt="Chip" height="30"> | [Chip](Chip) | 50 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Ms._Fortune.png" alt="Ms. Fortune" height="30"> | [Ms. Fortune](Ms-Fortune) | 35 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Pumpkin.png" alt="Pumpkin" height="30"> | [Pumpkin](Pumpkin) | 30 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Princess.png" alt="Princess" height="30"> | [Princess](Princess) | 30 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Quicksilver.png" alt="Quicksilver" height="30"> | [Quicksilver](Quicksilver) | 20 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Sunny.png" alt="Sunny" height="30"> | [Sunny](Sunny) | 10 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Misty.png" alt="Misty" height="30"> | [Misty](Misty) | 10 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Snowball.png" alt="Snowball" height="30"> | [Snowball](Snowball) | 5 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Smokey.png" alt="Smokey" height="30"> | [Smokey](Smokey) | 5 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Dottie.png" alt="Dottie" height="30"> | [Dottie](Dottie) | 5 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Pasty.png" alt="Pasty" height="30"> | [Pasty](Pasty) | 5 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Sooty.png" alt="Sooty" height="30"> | [Sooty](Sooty) | 3 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Peaches.png" alt="Peaches" height="30"> | [Peaches](Peaches) | 1 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Lexy.png" alt="Lexy" width="44"> | [Lexy](Lexy) | 100 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Chip.png" alt="Chip" width="44"> | [Chip](Chip) | 50 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Ms._Fortune.png" alt="Ms. Fortune" width="42"> | [Ms. Fortune](Ms-Fortune) | 35 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Pumpkin.png" alt="Pumpkin" width="44"> | [Pumpkin](Pumpkin) | 30 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Princess.png" alt="Princess" width="44"> | [Princess](Princess) | 30 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Quicksilver.png" alt="Quicksilver" width="44"> | [Quicksilver](Quicksilver) | 20 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Sunny.png" alt="Sunny" width="44"> | [Sunny](Sunny) | 10 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Misty.png" alt="Misty" width="44"> | [Misty](Misty) | 10 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Snowball.png" alt="Snowball" width="44"> | [Snowball](Snowball) | 5 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Smokey.png" alt="Smokey" width="44"> | [Smokey](Smokey) | 5 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Dottie.png" alt="Dottie" width="44"> | [Dottie](Dottie) | 5 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Pasty.png" alt="Pasty" width="44"> | [Pasty](Pasty) | 5 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Sooty.png" alt="Sooty" width="44"> | [Sooty](Sooty) | 3 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Peaches.png" alt="Peaches" width="44"> | [Peaches](Peaches) | 1 |

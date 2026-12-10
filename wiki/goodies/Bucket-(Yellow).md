@@ -17,17 +17,17 @@ A higher weight means the cat is more likely to pick this goodie.
 
 |  | Cat | Weight |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Sunny.png" alt="Sunny" height="30"> | [Sunny](Sunny) | 50 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Pasty.png" alt="Pasty" height="30"> | [Pasty](Pasty) | 50 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Princess.png" alt="Princess" height="30"> | [Princess](Princess) | 20 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Maple.png" alt="Maple" height="30"> | [Maple](Maple) | 20 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Willow.png" alt="Willow" height="30"> | [Willow](Willow) | 15 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Glimmer.png" alt="Glimmer" height="30"> | [Glimmer](Glimmer) | 15 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Spots.png" alt="Spots" height="30"> | [Spots](Spots) | 10 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Mack.png" alt="Mack" height="30"> | [Mack](Mack) | 10 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Caramel.png" alt="Caramel" height="30"> | [Caramel](Caramel) | 10 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Pumpkin.png" alt="Pumpkin" height="30"> | [Pumpkin](Pumpkin) | 5 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Pepper.png" alt="Pepper" height="30"> | [Pepper](Pepper) | 5 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Berry.png" alt="Berry" height="30"> | [Berry](Berry) | 5 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Sooty.png" alt="Sooty" height="30"> | [Sooty](Sooty) | 3 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Peaches.png" alt="Peaches" height="30"> | [Peaches](Peaches) | 1 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Sunny.png" alt="Sunny" width="44"> | [Sunny](Sunny) | 50 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Pasty.png" alt="Pasty" width="44"> | [Pasty](Pasty) | 50 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Princess.png" alt="Princess" width="44"> | [Princess](Princess) | 20 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Maple.png" alt="Maple" width="44"> | [Maple](Maple) | 20 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Willow.png" alt="Willow" width="44"> | [Willow](Willow) | 15 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Glimmer.png" alt="Glimmer" width="44"> | [Glimmer](Glimmer) | 15 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Spots.png" alt="Spots" width="44"> | [Spots](Spots) | 10 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Mack.png" alt="Mack" width="44"> | [Mack](Mack) | 10 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Caramel.png" alt="Caramel" width="44"> | [Caramel](Caramel) | 10 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Pumpkin.png" alt="Pumpkin" width="44"> | [Pumpkin](Pumpkin) | 5 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Pepper.png" alt="Pepper" width="44"> | [Pepper](Pepper) | 5 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Berry.png" alt="Berry" width="44"> | [Berry](Berry) | 5 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Sooty.png" alt="Sooty" width="44"> | [Sooty](Sooty) | 3 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Peaches.png" alt="Peaches" width="44"> | [Peaches](Peaches) | 1 |

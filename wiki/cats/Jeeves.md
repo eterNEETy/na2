@@ -11,7 +11,7 @@
 
 ## Memento
 
-<img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/mementos/Silver_Pocket_Watch.png" alt="Silver Pocket Watch" height="60">
+<img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/mementos/Silver_Pocket_Watch.png" alt="Silver Pocket Watch" width="113">
 
 **Silver Pocket Watch** (銀の懐中時計)
 

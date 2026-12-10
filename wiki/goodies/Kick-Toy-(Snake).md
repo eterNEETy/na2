@@ -17,11 +17,11 @@ A higher weight means the cat is more likely to pick this goodie.
 
 |  | Cat | Weight |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Smokey.png" alt="Smokey" height="30"> | [Smokey](Smokey) | 70 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Melange.png" alt="Melange" height="30"> | [Melange](Melange) | 70 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Bandit.png" alt="Bandit" height="30"> | [Bandit](Bandit) | 60 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Glimmer.png" alt="Glimmer" height="30"> | [Glimmer](Glimmer) | 50 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Rascal.png" alt="Rascal" height="30"> | [Rascal](Rascal) | 30 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Freckle.png" alt="Freckle" height="30"> | [Freckle](Freckle) | 8 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Sooty.png" alt="Sooty" height="30"> | [Sooty](Sooty) | 3 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Peaches.png" alt="Peaches" height="30"> | [Peaches](Peaches) | 2 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Smokey.png" alt="Smokey" width="44"> | [Smokey](Smokey) | 70 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Melange.png" alt="Melange" width="44"> | [Melange](Melange) | 70 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Bandit.png" alt="Bandit" width="44"> | [Bandit](Bandit) | 60 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Glimmer.png" alt="Glimmer" width="44"> | [Glimmer](Glimmer) | 50 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Rascal.png" alt="Rascal" width="44"> | [Rascal](Rascal) | 30 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Freckle.png" alt="Freckle" width="43"> | [Freckle](Freckle) | 8 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Sooty.png" alt="Sooty" width="44"> | [Sooty](Sooty) | 3 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Peaches.png" alt="Peaches" width="44"> | [Peaches](Peaches) | 2 |

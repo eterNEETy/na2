@@ -17,20 +17,20 @@ A higher weight means the cat is more likely to pick this goodie.
 
 |  | Cat | Weight |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Tabitha.png" alt="Tabitha" height="30"> | [Tabitha](Tabitha) | 30 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Breezy.png" alt="Breezy" height="30"> | [Breezy](Breezy) | 30 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Princess.png" alt="Princess" height="30"> | [Princess](Princess) | 30 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Rascal.png" alt="Rascal" height="30"> | [Rascal](Rascal) | 30 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Dipper.png" alt="Dipper" height="30"> | [Dipper](Dipper) | 30 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Snowball.png" alt="Snowball" height="30"> | [Snowball](Snowball) | 20 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Smokey.png" alt="Smokey" height="30"> | [Smokey](Smokey) | 20 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Callie.png" alt="Callie" height="30"> | [Callie](Callie) | 20 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Pasty.png" alt="Pasty" height="30"> | [Pasty](Pasty) | 20 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Quicksilver.png" alt="Quicksilver" height="30"> | [Quicksilver](Quicksilver) | 20 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Chocola.png" alt="Chocola" height="30"> | [Chocola](Chocola) | 15 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Misty.png" alt="Misty" height="30"> | [Misty](Misty) | 10 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Patches.png" alt="Patches" height="30"> | [Patches](Patches) | 10 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Cocoa.png" alt="Cocoa" height="30"> | [Cocoa](Cocoa) | 5 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Dottie.png" alt="Dottie" height="30"> | [Dottie](Dottie) | 5 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Sooty.png" alt="Sooty" height="30"> | [Sooty](Sooty) | 3 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Peaches.png" alt="Peaches" height="30"> | [Peaches](Peaches) | 1 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Tabitha.png" alt="Tabitha" width="44"> | [Tabitha](Tabitha) | 30 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Breezy.png" alt="Breezy" width="44"> | [Breezy](Breezy) | 30 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Princess.png" alt="Princess" width="44"> | [Princess](Princess) | 30 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Rascal.png" alt="Rascal" width="44"> | [Rascal](Rascal) | 30 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Dipper.png" alt="Dipper" width="44"> | [Dipper](Dipper) | 30 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Snowball.png" alt="Snowball" width="44"> | [Snowball](Snowball) | 20 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Smokey.png" alt="Smokey" width="44"> | [Smokey](Smokey) | 20 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Callie.png" alt="Callie" width="44"> | [Callie](Callie) | 20 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Pasty.png" alt="Pasty" width="44"> | [Pasty](Pasty) | 20 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Quicksilver.png" alt="Quicksilver" width="44"> | [Quicksilver](Quicksilver) | 20 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Chocola.png" alt="Chocola" width="44"> | [Chocola](Chocola) | 15 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Misty.png" alt="Misty" width="44"> | [Misty](Misty) | 10 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Patches.png" alt="Patches" width="44"> | [Patches](Patches) | 10 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Cocoa.png" alt="Cocoa" width="44"> | [Cocoa](Cocoa) | 5 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Dottie.png" alt="Dottie" width="44"> | [Dottie](Dottie) | 5 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Sooty.png" alt="Sooty" width="44"> | [Sooty](Sooty) | 3 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Peaches.png" alt="Peaches" width="44"> | [Peaches](Peaches) | 1 |

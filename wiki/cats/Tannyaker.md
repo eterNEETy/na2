@@ -11,7 +11,7 @@
 
 ## Memento
 
-<img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/mementos/Wooden_Abacus.png" alt="Wooden Abacus" height="60">
+<img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/mementos/Wooden_Abacus.png" alt="Wooden Abacus" width="110">
 
 **Wooden Abacus** (木製のそろばん)
 
@@ -21,5 +21,5 @@
 
 |  | Food | Preference |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/goodies/Sashimi_Boat.png" alt="Sashimi Boat" height="30"> | [Sashimi Boat](Sashimi-Boat) | 10 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/goodies/Sashimi.png" alt="Sashimi" height="30"> | [Sashimi](Sashimi) | 3 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/goodies/Sashimi_Boat.png" alt="Sashimi Boat" width="74"> | [Sashimi Boat](Sashimi-Boat) | 10 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/goodies/Sashimi.png" alt="Sashimi" width="81"> | [Sashimi](Sashimi) | 3 |

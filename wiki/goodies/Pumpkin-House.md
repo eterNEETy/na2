@@ -17,17 +17,17 @@ A higher weight means the cat is more likely to pick this goodie.
 
 |  | Cat | Weight |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Bolt.png" alt="Bolt" height="30"> | [Bolt](Bolt) | 70 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Spud.png" alt="Spud" height="30"> | [Spud](Spud) | 30 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Snowball.png" alt="Snowball" height="30"> | [Snowball](Snowball) | 25 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Dottie.png" alt="Dottie" height="30"> | [Dottie](Dottie) | 20 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Pickles.png" alt="Pickles" height="30"> | [Pickles](Pickles) | 15 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Tabitha.png" alt="Tabitha" height="30"> | [Tabitha](Tabitha) | 10 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Breezy.png" alt="Breezy" height="30"> | [Breezy](Breezy) | 10 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Spooky.png" alt="Spooky" height="30"> | [Spooky](Spooky) | 10 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Apricot.png" alt="Apricot" height="30"> | [Apricot](Apricot) | 10 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Shadow.png" alt="Shadow" height="30"> | [Shadow](Shadow) | 5 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Pepper.png" alt="Pepper" height="30"> | [Pepper](Pepper) | 5 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Ganache.png" alt="Ganache" height="30"> | [Ganache](Ganache) | 5 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Sooty.png" alt="Sooty" height="30"> | [Sooty](Sooty) | 3 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Peaches.png" alt="Peaches" height="30"> | [Peaches](Peaches) | 1 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Bolt.png" alt="Bolt" width="44"> | [Bolt](Bolt) | 70 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Spud.png" alt="Spud" width="44"> | [Spud](Spud) | 30 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Snowball.png" alt="Snowball" width="44"> | [Snowball](Snowball) | 25 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Dottie.png" alt="Dottie" width="44"> | [Dottie](Dottie) | 20 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Pickles.png" alt="Pickles" width="44"> | [Pickles](Pickles) | 15 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Tabitha.png" alt="Tabitha" width="44"> | [Tabitha](Tabitha) | 10 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Breezy.png" alt="Breezy" width="44"> | [Breezy](Breezy) | 10 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Spooky.png" alt="Spooky" width="44"> | [Spooky](Spooky) | 10 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Apricot.png" alt="Apricot" width="44"> | [Apricot](Apricot) | 10 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Shadow.png" alt="Shadow" width="44"> | [Shadow](Shadow) | 5 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Pepper.png" alt="Pepper" width="44"> | [Pepper](Pepper) | 5 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Ganache.png" alt="Ganache" width="44"> | [Ganache](Ganache) | 5 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Sooty.png" alt="Sooty" width="44"> | [Sooty](Sooty) | 3 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Peaches.png" alt="Peaches" width="44"> | [Peaches](Peaches) | 1 |

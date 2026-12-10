@@ -17,13 +17,13 @@ A higher weight means the cat is more likely to pick this goodie.
 
 |  | Cat | Weight |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Bolt.png" alt="Bolt" height="30"> | [Bolt](Bolt) | 100 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Melange.png" alt="Melange" height="30"> | [Melange](Melange) | 40 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Mack.png" alt="Mack" height="30"> | [Mack](Mack) | 30 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Pumpkin.png" alt="Pumpkin" height="30"> | [Pumpkin](Pumpkin) | 20 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Gabriel.png" alt="Gabriel" height="30"> | [Gabriel](Gabriel) | 15 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Dottie.png" alt="Dottie" height="30"> | [Dottie](Dottie) | 15 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Berry.png" alt="Berry" height="30"> | [Berry](Berry) | 15 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Fred.png" alt="Fred" height="30"> | [Fred](Fred) | 5 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Sooty.png" alt="Sooty" height="30"> | [Sooty](Sooty) | 3 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Peaches.png" alt="Peaches" height="30"> | [Peaches](Peaches) | 2 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Bolt.png" alt="Bolt" width="44"> | [Bolt](Bolt) | 100 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Melange.png" alt="Melange" width="44"> | [Melange](Melange) | 40 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Mack.png" alt="Mack" width="44"> | [Mack](Mack) | 30 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Pumpkin.png" alt="Pumpkin" width="44"> | [Pumpkin](Pumpkin) | 20 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Gabriel.png" alt="Gabriel" width="44"> | [Gabriel](Gabriel) | 15 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Dottie.png" alt="Dottie" width="44"> | [Dottie](Dottie) | 15 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Berry.png" alt="Berry" width="44"> | [Berry](Berry) | 15 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Fred.png" alt="Fred" width="44"> | [Fred](Fred) | 5 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Sooty.png" alt="Sooty" width="44"> | [Sooty](Sooty) | 3 |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Peaches.png" alt="Peaches" width="44"> | [Peaches](Peaches) | 2 |
