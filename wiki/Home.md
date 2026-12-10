@@ -5,6 +5,7 @@ A fan wiki for Neko Atsume 2.
 - [Cats](Cats): 89 cats, their food, favorite goodies and mementos
 - [Goodies](Goodies): 261 goodies, prices and the cats that visit them
 - [Mementos](Mementos): gifts each cat leaves behind
+- [Rare Cat Guide](Rare-Cat-Guide): which goodies attract each rare cat
 
 ## About the data
 
