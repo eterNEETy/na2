@@ -99,7 +99,7 @@ All cats in Neko Atsume 2.
 
 |  | Name | Japanese | Color | Personality | Memento |
 |---|---|---|---|---|---|
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Myneko_%28Magical%29.png" alt="Myneko (Magical)" width="58"> | [Myneko (Magical)](Myneko-%28Magical%29) | まいねこさん | Magical | CatChar701 |  |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Myneko_%28Fantasy%29.png" alt="Myneko (Fantasy)" width="58"> | [Myneko (Fantasy)](Myneko-%28Fantasy%29) | まいねこさん | Fantasy | CatChar702 |  |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Myneko_%28Transformable%29.png" alt="Myneko (Transformable)" width="58"> | [Myneko (Transformable)](Myneko-%28Transformable%29) | まいねこさん | Transformable | CatChar703 |  |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Myneko_%28Mystical%29.png" alt="Myneko (Mystical)" width="58"> | [Myneko (Mystical)](Myneko-%28Mystical%29) | まいねこさん | Mystical | CatChar704 |  |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Myneko_%28Magical%29.png" alt="Myneko (Magical)" width="58"> | [Myneko (Magical)](Myneko-%28Magical%29) | まいねこさん | Magical | CatChar701 | - |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Myneko_%28Fantasy%29.png" alt="Myneko (Fantasy)" width="58"> | [Myneko (Fantasy)](Myneko-%28Fantasy%29) | まいねこさん | Fantasy | CatChar702 | - |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Myneko_%28Transformable%29.png" alt="Myneko (Transformable)" width="58"> | [Myneko (Transformable)](Myneko-%28Transformable%29) | まいねこさん | Transformable | CatChar703 | - |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/cats/Myneko_%28Mystical%29.png" alt="Myneko (Mystical)" width="58"> | [Myneko (Mystical)](Myneko-%28Mystical%29) | まいねこさん | Mystical | CatChar704 | - |
