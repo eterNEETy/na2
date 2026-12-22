@@ -7,9 +7,10 @@
 | Japanese | けりぐるみ(つちのこ) |
 | Korean | 차기 인형(쓰치노코) |
 | Category | Toys |
-| Price | 200 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 200 |
+| Where to buy | Small · Toys |
 | Toughness | 1500 |
-| Repair cost | 35 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 35 |
 
 ## Visiting cats
 

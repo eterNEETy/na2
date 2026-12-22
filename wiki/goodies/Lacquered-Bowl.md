@@ -7,7 +7,8 @@
 | Japanese | 漆塗り高級お碗 |
 | Korean | 고급옻칠그릇 |
 | Category | Container |
-| Price | 25 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 25 |
+| Where to buy | Small · Container |
 
 ## Visiting cats
 

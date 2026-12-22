@@ -7,9 +7,10 @@
 | Japanese | ３段式タワー |
 | Korean | 3단식 타워 |
 | Category | Athletic |
-| Price | 320 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 320 |
+| Where to buy | Large · Athletic |
 | Toughness | 17500 |
-| Repair cost | 60 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 60 |
 
 ## Visiting cats
 

@@ -7,9 +7,10 @@
 | Japanese | アンティークチェア |
 | Korean | 안틱 의자 |
 | Category | Cushions |
-| Price | 1500 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 1500 |
+| Where to buy | Large · Cushions |
 | Toughness | 5100 |
-| Repair cost | 375 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 375 |
 
 ## Visiting cats
 

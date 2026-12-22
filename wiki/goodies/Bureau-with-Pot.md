@@ -7,9 +7,10 @@
 | Japanese | 壷つき和箪笥 |
 | Korean | 항아리 부착 서랍장 |
 | Category | Athletic |
-| Price | 950 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 950 |
+| Where to buy | Large · Athletic |
 | Toughness | 31500 |
-| Repair cost | 80 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 80 |
 
 ## Visiting cats
 

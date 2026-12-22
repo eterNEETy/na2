@@ -7,9 +7,10 @@
 | Japanese | あったか毛布(赤) |
 | Korean | 따뜻 담요(빨강) |
 | Category | Warm |
-| Price | 110 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 110 |
+| Where to buy | Small · Warm |
 | Toughness | 1600 |
-| Repair cost | 20 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 20 |
 
 ## Visiting cats
 

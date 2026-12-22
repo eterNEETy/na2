@@ -7,9 +7,10 @@
 | Japanese | ハウスデラックス |
 | Korean | 집모양박스 |
 | Category | Cardboards |
-| Price | 40 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 40 |
+| Where to buy | Large · Cardboards |
 | Toughness | 10000 |
-| Repair cost | 70 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 70 |
 
 ## Visiting cats
 

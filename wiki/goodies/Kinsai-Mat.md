@@ -7,9 +7,10 @@
 | Japanese | 金彩マット |
 | Korean | 금장 매트 |
 | Category | Cushions |
-| Price | 50 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 50 |
+| Where to buy | Small · Cushions |
 | Toughness | 2860 |
-| Repair cost | 312 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 312 |
 
 ## Visiting cats
 

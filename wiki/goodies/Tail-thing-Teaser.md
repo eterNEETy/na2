@@ -7,7 +7,8 @@
 | Japanese | ねこじゃらし |
 | Korean | 강아지풀 장난감 |
 | Category | Toys |
-| Price | 80 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 80 |
+| Where to buy | Small · Toys |
 | Toughness | 1300 |
 
 ## Visiting cats

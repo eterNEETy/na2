@@ -7,7 +7,8 @@
 | Japanese | ビッグスイーツタワー |
 | Korean | 빅 스위트 타워 |
 | Category | Athletic |
-| Price | 900 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 900 |
+| Where to buy | Large · Athletic |
 
 ## Visiting cats
 

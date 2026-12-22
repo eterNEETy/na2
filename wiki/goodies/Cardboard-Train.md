@@ -7,9 +7,10 @@
 | Japanese | 電車デラックス |
 | Korean | 디럭스 종이 기차 |
 | Category | Cardboards |
-| Price | 3000 silver fish / 60 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 3000 / <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 60 |
+| Where to buy | Large · Cardboards |
 | Toughness | 15000 |
-| Repair cost | 90 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 90 |
 
 ## Visiting cats
 

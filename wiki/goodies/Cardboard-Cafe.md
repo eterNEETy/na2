@@ -7,9 +7,10 @@
 | Japanese | カフェデラックス |
 | Korean | 카페모양박스 |
 | Category | Cardboards |
-| Price | 2500 silver fish / 50 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 2500 / <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 50 |
+| Where to buy | Large · Cardboards |
 | Toughness | 8700 |
-| Repair cost | 80 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 80 |
 
 ## Visiting cats
 

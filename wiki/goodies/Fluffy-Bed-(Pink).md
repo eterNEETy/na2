@@ -7,9 +7,10 @@
 | Japanese | ふんわりベッド(桃) |
 | Korean | 포근침대(복숭아색) |
 | Category | Cushions |
-| Price | 160 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 160 |
+| Where to buy | Small · Cushions |
 | Toughness | 1600 |
-| Repair cost | 35 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 35 |
 
 ## Visiting cats
 

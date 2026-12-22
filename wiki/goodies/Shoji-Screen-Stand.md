@@ -7,7 +7,8 @@
 | Japanese | 障子のついたて |
 | Korean | 쇼지 스크린 스탠드 |
 | Category | Other |
-| Price | 10 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 10 |
+| Where to buy | Small · Other |
 | Toughness | 1 |
 
 ## Visiting cats

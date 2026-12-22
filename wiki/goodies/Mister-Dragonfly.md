@@ -7,9 +7,10 @@
 | Japanese | トンボくん |
 | Korean | 잠자리씨 |
 | Category | Toys |
-| Price | 120 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 120 |
+| Where to buy | Small · Toys |
 | Toughness | 1600 |
-| Repair cost | 20 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 20 |
 
 ## Visiting cats
 

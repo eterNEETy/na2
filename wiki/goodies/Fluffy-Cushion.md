@@ -7,9 +7,10 @@
 | Japanese | もこもこクッション |
 | Korean | 푹신푹신 쿠션 |
 | Category | Cushions |
-| Price | 170 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 170 |
+| Where to buy | Small · Cushions |
 | Toughness | 1600 |
-| Repair cost | 30 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 30 |
 
 ## Visiting cats
 

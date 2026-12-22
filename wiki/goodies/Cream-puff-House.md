@@ -7,9 +7,10 @@
 | Japanese | シューハウス |
 | Korean | 슈크림 하우스 |
 | Category | Cushions |
-| Price | 19 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 19 |
+| Where to buy | Small · Cushions |
 | Toughness | 2600 |
-| Repair cost | 50 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 50 |
 
 ## Visiting cats
 

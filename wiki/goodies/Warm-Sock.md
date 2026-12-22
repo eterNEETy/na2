@@ -7,9 +7,10 @@
 | Japanese | あったかくつした |
 | Korean | 따뜻 양말 |
 | Category | Warm, Container |
-| Price | 110 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 110 |
+| Where to buy | Small · Warm · Container |
 | Toughness | 1500 |
-| Repair cost | 30 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 30 |
 
 ## Visiting cats
 

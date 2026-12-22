@@ -7,7 +7,8 @@
 | Japanese | ファンヒーター |
 | Korean | 팬 히터 |
 | Category | Warm |
-| Price | 32 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 32 |
+| Where to buy | Large · Warm |
 
 ## Visiting cats
 

@@ -7,9 +7,10 @@
 | Japanese | 取付け囲炉裏 |
 | Korean | 바닥난로 |
 | Category | Warm |
-| Price | 3500 silver fish / 70 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 3500 / <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 70 |
+| Where to buy | Large · Warm |
 | Toughness | 28000 |
-| Repair cost | 160 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 160 |
 
 ## Visiting cats
 

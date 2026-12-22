@@ -7,9 +7,10 @@
 | Japanese | 打ち水桶 |
 | Korean | 나무통 |
 | Category | Container |
-| Price | 500 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 500 |
+| Where to buy | Small · Container |
 | Toughness | 2800 |
-| Repair cost | 100 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 100 |
 
 ## Visiting cats
 

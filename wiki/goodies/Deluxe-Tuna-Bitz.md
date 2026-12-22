@@ -7,7 +7,8 @@
 | Japanese | 高級マグロ猫缶 |
 | Korean | 고급참치캔 |
 | Category | Snacks |
-| Price | 12 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 12 |
+| Where to buy | Small · Snacks |
 | Lasts | 180 minutes |
 | Memento rate | x2 |
 

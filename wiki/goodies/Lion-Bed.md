@@ -7,9 +7,10 @@
 | Japanese | なりきりライオン |
 | Korean | 사자 침대 |
 | Category | Cushions |
-| Price | 200 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 200 |
+| Where to buy | Small · Cushions |
 | Toughness | 2700 |
-| Repair cost | 50 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 50 |
 
 ## Visiting cats
 

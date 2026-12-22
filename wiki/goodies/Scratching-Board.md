@@ -7,7 +7,8 @@
 | Japanese | 横置き爪とぎ |
 | Korean | 가로 스크래쳐 |
 | Category | Toys |
-| Price | 180 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 180 |
+| Where to buy | Small · Toys |
 | Toughness | 300 |
 
 ## Visiting cats

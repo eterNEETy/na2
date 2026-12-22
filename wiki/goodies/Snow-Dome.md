@@ -7,7 +7,8 @@
 | Japanese | スノードーム |
 | Korean | 스노우 돔 |
 | Category | Cold, Other |
-| Price | 10 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 10 |
+| Where to buy | Small · Cold · Other |
 
 ## Visiting cats
 

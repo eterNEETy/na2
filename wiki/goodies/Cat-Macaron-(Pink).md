@@ -7,9 +7,10 @@
 | Japanese | ねこマカロン(ﾋﾟﾝｸ) |
 | Korean | 고양이 마카롱(핑크) |
 | Category | Cushions |
-| Price | 210 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 210 |
+| Where to buy | Small · Cushions |
 | Toughness | 2000 |
-| Repair cost | 40 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 40 |
 
 ## Visiting cats
 

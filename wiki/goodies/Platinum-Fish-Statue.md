@@ -7,7 +7,8 @@
 | Japanese | プラチナのにぼし像 |
 | Korean | 백금 멸치 동상 |
 | Category | Other |
-| Price | 50 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 50 |
+| Where to buy | Small · Other |
 
 ## Visiting cats
 

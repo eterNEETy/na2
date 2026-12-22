@@ -7,7 +7,8 @@
 | Japanese | ビニールぶくろ |
 | Korean | 비닐봉지 |
 | Category | Other |
-| Price | 10 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 10 |
+| Where to buy | Small · Other |
 | Toughness | 100 |
 
 ## Visiting cats

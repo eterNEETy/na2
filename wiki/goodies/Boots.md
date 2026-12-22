@@ -7,9 +7,10 @@
 | Japanese | ブーツ |
 | Korean | 부츠 |
 | Category | Container |
-| Price | 200 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 200 |
+| Where to buy | Small · Container (Dec, Jan, Feb only) |
 | Toughness | 4600 |
-| Repair cost | 100 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 100 |
 
 ## Visiting cats
 

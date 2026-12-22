@@ -7,9 +7,10 @@
 | Japanese | クッション(ｳｯﾄﾞ) |
 | Korean | 쿠션(우드) |
 | Category | Cushions |
-| Price | 17 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 17 |
+| Where to buy | Small · Cushions |
 | Toughness | 2100 |
-| Repair cost | 30 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 30 |
 
 ## Visiting cats
 

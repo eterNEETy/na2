@@ -7,7 +7,8 @@
 | Japanese | 黄金のにぼし像 |
 | Korean | 황금 멸치 동상 |
 | Category | Other |
-| Price | 24 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 24 |
+| Where to buy | Small · Other |
 
 ## Visiting cats
 

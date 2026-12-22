@@ -8,5 +8,6 @@
 | Korean | 알뜰 바삭바삭 과자 |
 | Category | Snacks |
 | Price | Not sold |
+| Where to buy | Small · Snacks |
 | Lasts | 480 minutes |
 | Memento rate | x0.2 |

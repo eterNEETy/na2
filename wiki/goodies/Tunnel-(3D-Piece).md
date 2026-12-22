@@ -7,9 +7,10 @@
 | Japanese | 立体型トンネル |
 | Korean | 터널(3D 형) |
 | Category | Athletic |
-| Price | 20 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 20 |
+| Where to buy | Large · Athletic |
 | Toughness | 7800 |
-| Repair cost | 35 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 35 |
 
 ## Visiting cats
 

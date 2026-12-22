@@ -7,9 +7,10 @@
 | Japanese | リゾートベッド |
 | Korean | 리조트 침대 |
 | Category | Cushions |
-| Price | 40 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 40 |
+| Where to buy | Small · Cushions (Jun, Jul, Aug only) |
 | Toughness | 3660 |
-| Repair cost | 200 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 200 |
 
 ## Visiting cats
 

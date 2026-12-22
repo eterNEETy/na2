@@ -7,9 +7,10 @@
 | Japanese | 唐草柄毛布 |
 | Korean | 아라베스크모양 담요 |
 | Category | Warm |
-| Price | 18 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 18 |
+| Where to buy | Small · Warm |
 | Toughness | 2600 |
-| Repair cost | 40 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 40 |
 
 ## Visiting cats
 

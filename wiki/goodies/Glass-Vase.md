@@ -7,7 +7,8 @@
 | Japanese | ガラス花瓶 |
 | Korean | 유리화병 |
 | Category | Container |
-| Price | 750 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 750 |
+| Where to buy | Small · Container |
 
 ## Visiting cats
 

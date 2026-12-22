@@ -7,7 +7,8 @@
 | Japanese | お刺身 |
 | Korean | 회 |
 | Category | Snacks |
-| Price | 5 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 5 |
+| Where to buy | Small · Snacks |
 | Lasts | 180 minutes |
 | Memento rate | x1.2 |
 

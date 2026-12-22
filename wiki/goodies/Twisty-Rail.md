@@ -7,7 +7,8 @@
 | Japanese | あっちこっちレール |
 | Korean | 여기저기 철로 |
 | Category | Toys |
-| Price | 20 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 20 |
+| Where to buy | Large · Toys |
 
 ## Visiting cats
 

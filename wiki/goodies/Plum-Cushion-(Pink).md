@@ -7,9 +7,10 @@
 | Japanese | ウメクッション（桃） |
 | Korean | 매화쿠션(복숭아색) |
 | Category | Cushions |
-| Price | 13 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 13 |
+| Where to buy | Small · Cushions |
 | Toughness | 2400 |
-| Repair cost | 40 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 40 |
 
 ## Visiting cats
 

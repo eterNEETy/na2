@@ -7,7 +7,8 @@
 | Japanese | 極冷アルミプレート |
 | Korean | 극냉 알루미늄 패드 |
 | Category | Cold |
-| Price | 150 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 150 |
+| Where to buy | Small · Cold |
 
 ## Visiting cats
 

@@ -7,9 +7,10 @@
 | Japanese | 松すのこ |
 | Korean | 소나무 침상 |
 | Category | Cushions |
-| Price | 240 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 240 |
+| Where to buy | Small · Cushions |
 | Toughness | 2650 |
-| Repair cost | 60 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 60 |
 
 ## Visiting cats
 

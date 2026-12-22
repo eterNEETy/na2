@@ -7,9 +7,10 @@
 | Japanese | 小判マット |
 | Korean | 소판 매트 |
 | Category | Cushions |
-| Price | 22 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 22 |
+| Where to buy | Small · Cushions |
 | Toughness | 1980 |
-| Repair cost | 70 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 70 |
 
 ## Visiting cats
 

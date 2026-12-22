@@ -7,9 +7,10 @@
 | Japanese | ビッグクッション |
 | Korean | 빅 큐션 |
 | Category | Cushions |
-| Price | 25 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 25 |
+| Where to buy | Small · Cushions |
 | Toughness | 5000 |
-| Repair cost | 70 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 70 |
 
 ## Visiting cats
 

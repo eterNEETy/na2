@@ -8,6 +8,7 @@
 | Korean | 디저트 글라스 |
 | Category | Container |
 | Price | Not sold |
+| Where to buy | Small · Container |
 
 ## Visiting cats
 

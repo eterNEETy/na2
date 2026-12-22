@@ -7,9 +7,10 @@
 | Japanese | ビッグクッション(白) |
 | Korean | 빅 쿠션(흰색) |
 | Category | Cushions |
-| Price | 700 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 700 |
+| Where to buy | Small · Cushions |
 | Toughness | 4600 |
-| Repair cost | 70 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 70 |
 
 ## Visiting cats
 

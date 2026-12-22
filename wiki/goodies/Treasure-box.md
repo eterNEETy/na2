@@ -7,9 +7,10 @@
 | Japanese | トレジャーボックス |
 | Korean | 보물박스 |
 | Category | Container |
-| Price | 400 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 400 |
+| Where to buy | Small · Container |
 | Toughness | 2500 |
-| Repair cost | 60 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 60 |
 
 ## Visiting cats
 

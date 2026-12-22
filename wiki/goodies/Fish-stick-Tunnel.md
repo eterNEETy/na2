@@ -7,9 +7,10 @@
 | Japanese | ちくわトンネル |
 | Korean | 터널(찌꾸와 오뎅형) |
 | Category | Athletic |
-| Price | 240 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 240 |
+| Where to buy | Large · Athletic |
 | Toughness | 2900 |
-| Repair cost | 20 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 20 |
 
 ## Visiting cats
 

@@ -7,9 +7,10 @@
 | Japanese | 高級丸太爪とぎ |
 | Korean | 고급원통 스크레쳐 |
 | Category | Toys |
-| Price | 30 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 30 |
+| Where to buy | Small · Toys |
 | Toughness | 2200 |
-| Repair cost | 60 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 60 |
 
 ## Visiting cats
 

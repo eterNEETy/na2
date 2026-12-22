@@ -8,8 +8,9 @@
 | Korean | 아이스 버킷(빙수) |
 | Category | Container |
 | Price | Not sold |
+| Where to buy | Small · Container |
 | Toughness | 1690 |
-| Repair cost | 30 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 30 |
 
 ## Visiting cats
 

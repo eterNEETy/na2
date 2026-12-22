@@ -7,9 +7,10 @@
 | Japanese | クリスマスバケツ(赤) |
 | Korean | 빨강 크리스마스 바구니 |
 | Category | Container |
-| Price | 75 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 75 |
+| Where to buy | Small · Container |
 | Toughness | 1900 |
-| Repair cost | 15 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 15 |
 
 ## Visiting cats
 

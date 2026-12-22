@@ -7,9 +7,10 @@
 | Japanese | アスレチックジム |
 | Korean | 운동 헬쓰장 |
 | Category | Athletic |
-| Price | 650 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 650 |
+| Where to buy | Large · Athletic |
 | Toughness | 24000 |
-| Repair cost | 60 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 60 |
 
 ## Visiting cats
 

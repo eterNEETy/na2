@@ -7,7 +7,8 @@
 | Japanese | 壷 |
 | Korean | 항아리 |
 | Category | Container |
-| Price | 15 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 15 |
+| Where to buy | Small · Container |
 
 ## Visiting cats
 

@@ -7,9 +7,10 @@
 | Japanese | テント・レッドモダン |
 | Korean | 텐트(레드 모던) |
 | Category | Outdoor |
-| Price | 22 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 22 |
+| Where to buy | Small · Outdoor |
 | Toughness | 2300 |
-| Repair cost | 45 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 45 |
 
 ## Visiting cats
 

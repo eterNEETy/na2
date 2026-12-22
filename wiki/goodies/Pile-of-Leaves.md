@@ -7,9 +7,10 @@
 | Japanese | ぽんぽん落ち葉山 |
 | Korean | 퐁퐁 가득낙엽 |
 | Category | Warm, Other |
-| Price | 400 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 400 |
+| Where to buy | Small · Warm · Other |
 | Toughness | 1550 |
-| Repair cost | 25 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 25 |
 
 ## Visiting cats
 

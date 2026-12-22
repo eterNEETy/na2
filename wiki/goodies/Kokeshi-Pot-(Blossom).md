@@ -7,7 +7,8 @@
 | Japanese | 壷こけし(花) |
 | Korean | 코케시 항아리(꽃) |
 | Category | Container |
-| Price | 40 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 40 |
+| Where to buy | Small · Container |
 
 ## Visiting cats
 

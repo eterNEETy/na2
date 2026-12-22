@@ -7,9 +7,10 @@
 | Japanese | ドーム型ブラック |
 | Korean | 돔 형 블랙 |
 | Category | Cushions |
-| Price | 17 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 17 |
+| Where to buy | Small · Cushions |
 | Toughness | 2900 |
-| Repair cost | 70 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 70 |
 
 ## Visiting cats
 

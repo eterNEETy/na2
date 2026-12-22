@@ -7,9 +7,10 @@
 | Japanese | ハンモック(黄) |
 | Korean | 그물침대(노란색) |
 | Category | Cushions |
-| Price | 210 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 210 |
+| Where to buy | Small · Cushions |
 | Toughness | 1550 |
-| Repair cost | 35 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 35 |
 
 ## Visiting cats
 

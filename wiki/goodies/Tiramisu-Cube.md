@@ -7,9 +7,10 @@
 | Japanese | ティラミスキューブ |
 | Korean | 티라미스큐브 |
 | Category | Cushions |
-| Price | 28 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 28 |
+| Where to buy | Small · Cushions |
 | Toughness | 5500 |
-| Repair cost | 50 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 50 |
 
 ## Visiting cats
 

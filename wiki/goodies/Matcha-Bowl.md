@@ -8,6 +8,7 @@
 | Korean | 말차 사발 |
 | Category | Container |
 | Price | Not sold |
+| Where to buy | Small · Container |
 
 ## Visiting cats
 

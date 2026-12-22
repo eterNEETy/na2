@@ -7,9 +7,10 @@
 | Japanese | きのこクッション(青) |
 | Korean | 버섯쿠션(파란색) |
 | Category | Cushions |
-| Price | 210 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 210 |
+| Where to buy | Small · Cushions |
 | Toughness | 1200 |
-| Repair cost | 45 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 45 |
 
 ## Visiting cats
 

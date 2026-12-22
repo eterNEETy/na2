@@ -7,9 +7,10 @@
 | Japanese | ビーチパラソル |
 | Korean | 비치 파라솔 |
 | Category | Outdoor |
-| Price | 340 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 340 |
+| Where to buy | Large · Outdoor |
 | Toughness | 14500 |
-| Repair cost | 60 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 60 |
 
 ## Visiting cats
 

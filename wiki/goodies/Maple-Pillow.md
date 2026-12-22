@@ -7,9 +7,10 @@
 | Japanese | もみじ座布団 |
 | Korean | 단풍 방석 |
 | Category | Cushions |
-| Price | 220 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 220 |
+| Where to buy | Small · Cushions |
 | Toughness | 1700 |
-| Repair cost | 30 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 30 |
 
 ## Visiting cats
 

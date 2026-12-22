@@ -7,9 +7,10 @@
 | Japanese | ラタンのベッド |
 | Korean | 라탄 침대 |
 | Category | Cushions |
-| Price | 200 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 200 |
+| Where to buy | Small · Cushions (Jun, Jul, Aug only) |
 | Toughness | 2480 |
-| Repair cost | 100 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 100 |
 
 ## Visiting cats
 

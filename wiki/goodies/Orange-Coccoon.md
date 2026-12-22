@@ -7,9 +7,10 @@
 | Japanese | オレンジコクーン |
 | Korean | 오렌지 코쿤 |
 | Category | Cushions |
-| Price | 350 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 350 |
+| Where to buy | Small · Cushions |
 | Toughness | 1850 |
-| Repair cost | 30 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 30 |
 
 ## Visiting cats
 

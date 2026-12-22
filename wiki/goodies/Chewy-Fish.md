@@ -7,9 +7,10 @@
 | Japanese | かみかみおさかな |
 | Korean | 씹씹 물고기 |
 | Category | Toys |
-| Price | 200 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 200 |
+| Where to buy | Small · Toys |
 | Toughness | 1600 |
-| Repair cost | 25 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 25 |
 
 ## Visiting cats
 

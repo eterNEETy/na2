@@ -7,7 +7,8 @@
 | Japanese | 極厚ひんやりマット |
 | Korean | 아주 두꺼운 쿨매트 |
 | Category | Cushions, Cold |
-| Price | 130 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 130 |
+| Where to buy | Small · Cushions · Cold |
 
 ## Visiting cats
 

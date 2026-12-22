@@ -7,7 +7,8 @@
 | Japanese | プラケース |
 | Korean | 플라스틱 케이스 |
 | Category | Container, Other |
-| Price | 50 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 50 |
+| Where to buy | Small · Container · Other |
 
 ## Visiting cats
 

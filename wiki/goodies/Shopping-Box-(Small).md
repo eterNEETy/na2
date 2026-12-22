@@ -7,7 +7,8 @@
 | Japanese | ダンボール(小) |
 | Korean | 골판지 상자박스(소) |
 | Category | Cardboards, Container |
-| Price | 70 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 70 |
+| Where to buy | Small · Cardboards · Container |
 | Toughness | 1400 |
 
 ## Visiting cats

@@ -7,9 +7,10 @@
 | Japanese | ザウルスデラックス |
 | Korean | 공룡박스 |
 | Category | Cardboards |
-| Price | 999 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 999 |
+| Where to buy | Large · Cardboards |
 | Toughness | 5800 |
-| Repair cost | 60 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 60 |
 
 ## Visiting cats
 

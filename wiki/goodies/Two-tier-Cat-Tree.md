@@ -7,9 +7,10 @@
 | Japanese | ２段式タワー |
 | Korean | 2단식 타워 |
 | Category | Athletic |
-| Price | 240 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 240 |
+| Where to buy | Large · Athletic |
 | Toughness | 14500 |
-| Repair cost | 60 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 60 |
 
 ## Visiting cats
 

@@ -7,9 +7,10 @@
 | Japanese | テント・ブリザード |
 | Korean | 텐트(블리자드) |
 | Category | Cold, Outdoor |
-| Price | 190 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 190 |
+| Where to buy | Small · Cold · Outdoor |
 | Toughness | 1500 |
-| Repair cost | 35 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 35 |
 
 ## Visiting cats
 

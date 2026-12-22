@@ -7,7 +7,8 @@
 | Japanese | インスタントカメラ |
 | Korean | 인스턴트 카메라 |
 | Category | Other |
-| Price | 55 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 55 |
+| Where to buy | Small · Other |
 | Toughness | 10 |
 
 ## Visiting cats

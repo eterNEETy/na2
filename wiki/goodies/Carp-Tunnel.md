@@ -7,9 +7,10 @@
 | Japanese | 鯉のぼりトンネル |
 | Korean | 터널(붕어형) |
 | Category | Athletic |
-| Price | 18 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 18 |
+| Where to buy | Large · Athletic |
 | Toughness | 4100 |
-| Repair cost | 35 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 35 |
 
 ## Visiting cats
 

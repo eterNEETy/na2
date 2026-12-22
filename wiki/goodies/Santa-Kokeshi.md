@@ -7,7 +7,8 @@
 | Japanese | サンタのこけし |
 | Korean | 산타 코케시 |
 | Category | Container |
-| Price | 45 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 45 |
+| Where to buy | Small · Container |
 
 ## Visiting cats
 

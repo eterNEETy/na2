@@ -7,9 +7,10 @@
 | Japanese | アスレチックタワー |
 | Korean | 운동 타워 |
 | Category | Athletic |
-| Price | 500 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 500 |
+| Where to buy | Large · Athletic |
 | Toughness | 29500 |
-| Repair cost | 60 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 60 |
 
 ## Visiting cats
 

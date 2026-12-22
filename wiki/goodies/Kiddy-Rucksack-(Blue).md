@@ -7,9 +7,10 @@
 | Japanese | キッズリュック(ｽｶｲ) |
 | Korean | 어린이 배낭(하늘) |
 | Category | Container |
-| Price | 230 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 230 |
+| Where to buy | Small · Container |
 | Toughness | 3000 |
-| Repair cost | 30 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 30 |
 
 ## Visiting cats
 

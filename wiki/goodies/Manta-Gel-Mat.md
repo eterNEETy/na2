@@ -7,7 +7,8 @@
 | Japanese | マンタマット |
 | Korean | 가오리 매트 |
 | Category | Cushions, Cold |
-| Price | 450 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 450 |
+| Where to buy | Small · Cushions · Cold |
 
 ## Visiting cats
 

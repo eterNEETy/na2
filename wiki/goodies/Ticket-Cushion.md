@@ -7,9 +7,10 @@
 | Japanese | きっぷクッション |
 | Korean | 티켓 쿠션 |
 | Category | Cushions |
-| Price | 120 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 120 |
+| Where to buy | Small · Cushions |
 | Toughness | 2600 |
-| Repair cost | 30 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 30 |
 
 ## Visiting cats
 

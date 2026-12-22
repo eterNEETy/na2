@@ -7,7 +7,8 @@
 | Japanese | ひんやりマットＬ |
 | Korean | 냉매트 L |
 | Category | Cushions, Cold |
-| Price | 390 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 390 |
+| Where to buy | Large · Cushions · Cold |
 
 ## Visiting cats
 

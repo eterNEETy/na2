@@ -7,7 +7,8 @@
 | Japanese | 高級かりかり |
 | Korean | 고급 바삭바삭 과자 |
 | Category | Snacks |
-| Price | 30 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 30 |
+| Where to buy | Small · Snacks |
 | Lasts | 360 minutes |
 | Memento rate | x1 |
 

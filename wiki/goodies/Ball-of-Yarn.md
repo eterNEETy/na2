@@ -7,7 +7,8 @@
 | Japanese | 毛糸玉 |
 | Korean | 털실공 |
 | Category | Balls |
-| Price | 120 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 120 |
+| Where to buy | Small · Balls |
 | Toughness | 500 |
 
 ## Visiting cats

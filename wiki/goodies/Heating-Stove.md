@@ -7,7 +7,8 @@
 | Japanese | ストーブ |
 | Korean | 스토브 |
 | Category | Warm |
-| Price | 600 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 600 |
+| Where to buy | Large · Warm |
 
 ## Visiting cats
 

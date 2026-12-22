@@ -7,9 +7,10 @@
 | Japanese | ビーチボール |
 | Korean | 비치볼 |
 | Category | Balls |
-| Price | 85 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 85 |
+| Where to buy | Small · Balls |
 | Toughness | 2700 |
-| Repair cost | 10 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 10 |
 
 ## Visiting cats
 

@@ -7,9 +7,10 @@
 | Japanese | オレンジキューブ |
 | Korean | 오렌지큐브 |
 | Category | Cushions |
-| Price | 320 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 320 |
+| Where to buy | Small · Cushions |
 | Toughness | 3600 |
-| Repair cost | 45 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 45 |
 
 ## Visiting cats
 

@@ -7,9 +7,10 @@
 | Japanese | トンネルホルスタイン |
 | Korean | 터널(소모양형) |
 | Category | Athletic |
-| Price | 300 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 300 |
+| Where to buy | Large · Athletic |
 | Toughness | 2900 |
-| Repair cost | 25 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 25 |
 
 ## Visiting cats
 

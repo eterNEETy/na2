@@ -7,9 +7,10 @@
 | Japanese | トンネル(I型) |
 | Korean | 터널(I 형) |
 | Category | Athletic |
-| Price | 160 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 160 |
+| Where to buy | Large · Athletic |
 | Toughness | 3200 |
-| Repair cost | 20 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 20 |
 
 ## Visiting cats
 

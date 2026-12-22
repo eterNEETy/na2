@@ -7,9 +7,10 @@
 | Japanese | たまごベッド(ﾎﾜｲﾄ) |
 | Korean | 달걀 침대(화이트) |
 | Category | Cushions |
-| Price | 550 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 550 |
+| Where to buy | Small · Cushions |
 | Toughness | 1900 |
-| Repair cost | 50 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 50 |
 
 ## Visiting cats
 

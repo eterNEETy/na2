@@ -7,7 +7,8 @@
 | Japanese | 鉄製茶釜 |
 | Korean | 차철솥가마 |
 | Category | Container |
-| Price | 770 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 770 |
+| Where to buy | Small · Container |
 
 ## Visiting cats
 

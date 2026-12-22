@@ -7,9 +7,10 @@
 | Japanese | かぼちゃハウスDX |
 | Korean | 펌킨 하우스 DX |
 | Category | Cushions |
-| Price | 40 gold fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 40 |
+| Where to buy | Small · Cushions (Sep, Oct, Nov only) |
 | Toughness | 4500 |
-| Repair cost | 150 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 150 |
 
 ## Visiting cats
 

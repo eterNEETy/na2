@@ -7,9 +7,10 @@
 | Japanese | ねずみさん |
 | Korean | 미스터 생쥐 |
 | Category | Toys |
-| Price | 140 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 140 |
+| Where to buy | Small · Toys |
 | Toughness | 1400 |
-| Repair cost | 20 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 20 |
 
 ## Visiting cats
 

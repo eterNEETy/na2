@@ -7,9 +7,10 @@
 | Japanese | たらい |
 | Korean | 타라이 |
 | Category | Container |
-| Price | 340 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 340 |
+| Where to buy | Small · Container |
 | Toughness | 2700 |
-| Repair cost | 30 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 30 |
 
 ## Visiting cats
 

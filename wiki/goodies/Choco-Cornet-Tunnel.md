@@ -7,9 +7,10 @@
 | Japanese | チョココロネトンネル |
 | Korean | 터널(소라초코형) |
 | Category | Athletic |
-| Price | 350 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 350 |
+| Where to buy | Small · Athletic |
 | Toughness | 2700 |
-| Repair cost | 40 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 40 |
 
 ## Visiting cats
 

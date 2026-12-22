@@ -7,9 +7,10 @@
 | Japanese | ピンポン球 |
 | Korean | 탁구공 |
 | Category | Balls |
-| Price | 50 silver fish |
+| Price | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 50 |
+| Where to buy | Small · Balls |
 | Toughness | 2700 |
-| Repair cost | 12 silver fish |
+| Repair cost | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 12 |
 
 ## Visiting cats
 
