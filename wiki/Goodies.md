@@ -4,15 +4,15 @@ All goodies in Neko Atsume 2, grouped by category.
 
 ## Snacks
 
-|  | Name | Japanese | Price |
-|---|---|---|---|
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/goodies/Thrifty_Bitz.png" alt="Thrifty Bitz" width="77"> | [Thrifty Bitz](Thrifty-Bitz) | お徳用かりかり | Not sold |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/goodies/Frisky_Bitz.png" alt="Frisky Bitz" width="77"> | [Frisky Bitz](Frisky-Bitz) | 高級かりかり | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 30 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/goodies/Ritzy_Bitz.png" alt="Ritzy Bitz" width="57"> | [Ritzy Bitz](Ritzy-Bitz) | 猫缶 | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 3 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/goodies/Bonito_Bitz.png" alt="Bonito Bitz" width="54"> | [Bonito Bitz](Bonito-Bitz) | かつおぶし猫缶 | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 7 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/goodies/Deluxe_Tuna_Bitz.png" alt="Deluxe Tuna Bitz" width="57"> | [Deluxe Tuna Bitz](Deluxe-Tuna-Bitz) | 高級マグロ猫缶 | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 12 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/goodies/Sashimi.png" alt="Sashimi" width="108"> | [Sashimi](Sashimi) | お刺身 | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 5 |
-| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/goodies/Sashimi_Boat.png" alt="Sashimi Boat" width="99"> | [Sashimi Boat](Sashimi-Boat) | 舟盛り | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 2500 / <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 50 |
+|  | Name | Japanese | Price | Lasts |
+|---|---|---|---|---|
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/goodies/Thrifty_Bitz.png" alt="Thrifty Bitz" width="77"> | [Thrifty Bitz](Thrifty-Bitz) | お徳用かりかり | Not sold | 480 min |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/goodies/Frisky_Bitz.png" alt="Frisky Bitz" width="77"> | [Frisky Bitz](Frisky-Bitz) | 高級かりかり | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 30 | 360 min |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/goodies/Ritzy_Bitz.png" alt="Ritzy Bitz" width="57"> | [Ritzy Bitz](Ritzy-Bitz) | 猫缶 | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 3 | 180 min |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/goodies/Bonito_Bitz.png" alt="Bonito Bitz" width="54"> | [Bonito Bitz](Bonito-Bitz) | かつおぶし猫缶 | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 7 | 180 min |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/goodies/Deluxe_Tuna_Bitz.png" alt="Deluxe Tuna Bitz" width="57"> | [Deluxe Tuna Bitz](Deluxe-Tuna-Bitz) | 高級マグロ猫缶 | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 12 | 180 min |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/goodies/Sashimi.png" alt="Sashimi" width="108"> | [Sashimi](Sashimi) | お刺身 | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 5 | 180 min |
+| <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/goodies/Sashimi_Boat.png" alt="Sashimi Boat" width="99"> | [Sashimi Boat](Sashimi-Boat) | 舟盛り | <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Silver_Fish.png" alt="Silver fish" width="31"> 2500 / <img src="https://raw.githubusercontent.com/eterNEETy/na2/main/assets/ui/Gold_Fish.png" alt="Gold fish" width="31"> 50 | 60 min |
 
 ## Balls
 
